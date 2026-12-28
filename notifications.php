@@ -115,7 +115,7 @@ $chk = fn(string $k) => !empty($p[$k]) ? 'checked' : '';
                         <div><label class="form-label">Bitiş</label><input type="time" class="form-control" id="water_end" value="<?= $nfEsc($p['water_end']) ?>"></div>
                         <div><label class="form-label">Sıklık</label>
                             <select class="form-select" id="water_every_min">
-                                <?php foreach ([45 => '45 dk', 60 => '1 saat', 90 => '1,5 saat', 120 => '2 saat', 180 => '3 saat'] as $m => $l): ?>
+                                <?php foreach ([30 => '30 dk', 45 => '45 dk', 60 => '1 saat', 90 => '1,5 saat', 120 => '2 saat', 180 => '3 saat'] as $m => $l): ?>
                                     <option value="<?= $m ?>" <?= (int)$p['water_every_min'] === $m ? 'selected' : '' ?>>Her <?= $l ?></option>
                                 <?php endforeach; ?>
                             </select>
