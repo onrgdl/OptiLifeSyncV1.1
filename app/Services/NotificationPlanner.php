@@ -35,7 +35,7 @@ final class NotificationPlanner
         'morning_enabled'  => true,
         'morning_time'     => '07:45',
         'water_enabled'    => true,
-        'water_every_min'  => 90,
+        'water_every_min'  => 30,
         'water_start'      => '09:00',
         'water_end'        => '21:30',
         'macro_enabled'    => true,
