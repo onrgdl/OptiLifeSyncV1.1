@@ -195,7 +195,7 @@ final class NotificationPlanner
         // Su: gün içinde düzenli aralıklarla
         if ($p['water_enabled']) {
             $i = 0;
-            for ($m = self::toMin($p['water_start']); $m <= self::toMin($p['water_end']) && $i < 24; $m += $p['water_every_min'], $i++) {
+            for ($m = self::toMin($p['water_start']); $m <= self::toMin($p['water_end']) && $i < 30; $m += $p['water_every_min'], $i++) {
                 $add(self::ID_WATER_BASE + $i, 'water', $m, $all, [
                     'title' => '💧 Su vakti', 'body' => 'Bir bardak su içmeyi unutma.', 'fallback' => true,
                 ]);
